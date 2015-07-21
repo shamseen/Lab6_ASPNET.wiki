@@ -5,4 +5,5 @@
 
 
 **3. In what folder is your database stored?**
+
 App_Data in the root directory.
