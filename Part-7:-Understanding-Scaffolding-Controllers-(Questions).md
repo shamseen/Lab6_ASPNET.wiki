@@ -14,4 +14,4 @@ POST
 
    * `@Html.AntiForgeryToken()` will generate a hidden token that will be checked by [ValidateAntiForgeryToken] in the controller's definition for that particular action method. If the two tokens match, then the action method will run. This prevents hackers from using a logged-in user to do significant actions without their knowledge (Cross-site request forgery attack).
 
-   * `@Html.ValidateMessageFor()` will generate text to be the message that shows when a user has tried to enter an invalid value into an input element.
+   * `@Html.ValidateMessageFor(..)` will generate text to be the message that shows when a user has tried to enter an invalid value into an input element.
